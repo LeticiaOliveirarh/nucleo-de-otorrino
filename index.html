@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Núcleo de Otorrino BH</title>
-<meta name="description" content="Otorrinolaringologia em Belo Horizonte desde 1993: pronto atendimento todos os dias, consultas, exames, Laboratório do Sono e Especialização em Otorrinolaringologia.">
+<meta name="description" content="Otorrinolaringologia em Belo Horizonte há mais de 30 anos: pronto atendimento todos os dias, consultas, exames, Laboratório do Sono e Especialização em Otorrinolaringologia credenciada pela ABORL-CCF.">
 <meta name="theme-color" content="#00386B">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
@@ -21,10 +21,11 @@
   "@context": "https://schema.org",
   "@type": "MedicalClinic",
   "name": "Núcleo de Otorrino BH",
+  "legalName": "Núcleo de Otorrino Ltda.",
+  "taxID": "70.947.908/0001-92",
   "foundingDate": "1993-04",
   "medicalSpecialty": "Otolaryngologic",
   "telephone": "+55-31-3228-0000",
-  "url": "https://www.nucleodeotorrinobh.com.br/",
   "sameAs": ["https://www.instagram.com/nucleodeotorrinobh_/"],
   "department": [
     {"@type": "MedicalClinic", "name": "Unidade I: Pronto Atendimento",
@@ -43,7 +44,7 @@
 
 <div class="util">
   <div class="in util-in">
-    <p>Central de marcação <a href="tel:+553132280000">(31) 3228-0000</a>, telefone e WhatsApp</p>
+    <p>Central de agendamento: <a href="tel:+553132280000">(31) 3228-0000</a>, telefone e WhatsApp</p>
     <div class="util-links">
       <a href="https://www.entregadeexames.com.br/" target="_blank" rel="noopener">Resultados de exames</a>
       <a class="ig" href="https://www.instagram.com/nucleodeotorrinobh_/" target="_blank" rel="noopener" aria-label="Instagram do Núcleo de Otorrino">
@@ -53,7 +54,7 @@
   </div>
 </div>
 
-<header class="topo" id="topo">
+<header class="topo">
   <div class="in topo-in">
     <a href="#inicio" class="marca" aria-label="Núcleo de Otorrino, início">
       <img src="assets/logo/logo-horizontal-oficial.svg" alt="Núcleo de Otorrino" width="200" height="59">
@@ -61,7 +62,7 @@
     <button class="menu-bt" aria-expanded="false" aria-controls="menu"><span></span><span></span><span class="sr">Abrir menu</span></button>
     <nav id="menu" aria-label="Principal">
       <a href="#nucleo">O Núcleo</a>
-      <a href="#horarios">Unidades e horários</a>
+      <a href="#unidades">Unidades e horários</a>
       <a href="#exames">Exames</a>
       <a href="#sono">Laboratório do Sono</a>
       <a href="#especializacao">Especialização</a>
@@ -73,70 +74,62 @@
 
 <main id="inicio">
 
+<!-- CAPA -->
 <section class="capa">
-  <div class="in capa-in">
+  <div class="in capa-grade">
     <div class="capa-texto">
-      <h1>Ouvido, nariz e garganta em Belo Horizonte desde 1993</h1>
-      <p>Pronto atendimento todos os dias, consultas, exames e Laboratório do Sono, com uma equipe que também forma novos otorrinolaringologistas.</p>
+      <h1>Otorrinolaringologia em Belo Horizonte há mais de 30 anos</h1>
+      <p>Pronto atendimento todos os dias, consultas, exames e Laboratório do Sono, em três endereços. O Núcleo também forma novos especialistas, em programa credenciado pela ABORL-CCF.</p>
       <div class="acoes">
         <a class="bt bt-ouro" href="https://wa.me/553132280000?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener">Agendar consulta ou exame</a>
-        <a class="link-claro" href="#horarios">Ver unidades e horários</a>
+        <a class="link-claro" href="#unidades">Ver unidades e horários</a>
       </div>
     </div>
-    <figure class="moldura" aria-hidden="true">
-      <span class="onda-som"></span><span class="onda-som"></span><span class="onda-som"></span>
-      <svg viewBox="20.4 21.4 181.9 181.9">
-        <circle class="m-anel" cx="111" cy="110" r="61.9"/>
-        <path class="m-azul" d="M33.76 36.7 L33.76 99.14 A78 78 0 0 1 188.24 99.14"/>
-        <path class="m-ouro" d="M33.72 120.59 A78 78 0 0 0 188.28 120.59"/>
-      </svg>
-    </figure>
+    <aside class="painel" aria-label="Horários de atendimento">
+      <p class="painel-tit">Horários de atendimento</p>
+      <dl>
+        <div class="painel-linha">
+          <dt>Pronto Atendimento</dt>
+          <dd>Todos os dias, das 7h às 21h<span class="status" data-status="pa"></span></dd>
+        </div>
+        <div class="painel-linha">
+          <dt>Consultas</dt>
+          <dd>Segunda a sexta, das 7h às 18h<span class="status" data-status="consultas"></span></dd>
+        </div>
+        <div class="painel-linha">
+          <dt>Exames</dt>
+          <dd>Segunda a sexta, das 7h às 18h<br>Sábado, das 7h às 13h<span class="status" data-status="exames"></span></dd>
+        </div>
+        <div class="painel-linha">
+          <dt>Polissonografia</dt>
+          <dd>Exame noturno, com agendamento</dd>
+        </div>
+      </dl>
+    </aside>
   </div>
-</section>
-
-<section class="horarios" id="horarios">
-  <div class="in">
-    <h2>Unidades e horários</h2>
-    <div class="unidades">
-      <article class="unidade">
-        <div class="placa placa-azul" aria-hidden="true"><span class="placa-num">I</span><span class="placa-txt">7h às 21h<br>todos os dias</span></div>
-        <p class="u-nome">Unidade I</p>
-        <h3>Pronto Atendimento</h3>
-        <p class="u-end"><a href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+do+Contorno+6687+Belo+Horizonte+MG" target="_blank" rel="noopener">Av. do Contorno, 6.687</a></p>
-        <p>Todos os dias, inclusive feriados, das 7h às 21h <span class="status" data-status="pa"></span></p>
-        <p class="u-como">Por ordem de chegada, sem agendamento.</p>
-      </article>
-      <article class="unidade">
-        <div class="placa placa-clara" aria-hidden="true"><span class="placa-num">II</span><span class="placa-txt">10 consultórios<br>e salas de exame</span></div>
-        <p class="u-nome">Unidade II</p>
-        <h3>Consultas e exames</h3>
-        <p class="u-end"><a href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+do+Contorno+6500+Funcionarios+Belo+Horizonte+MG" target="_blank" rel="noopener">Av. do Contorno, 6.500, 5º andar, Funcionários</a></p>
-        <p>Consultas de segunda a sexta, das 7h às 18h.<br>Exames de segunda a sexta, das 7h às 18h, e aos sábados, das 7h às 13h.</p>
-        <p class="u-como">Com agendamento pelo <a href="tel:+553132280000">(31) 3228-0000</a>, telefone e WhatsApp.</p>
-      </article>
-      <article class="unidade">
-        <div class="placa placa-noite" aria-hidden="true"><svg class="lua" viewBox="0 0 64 64"><path d="M40 6a26 26 0 1 0 18 44A22 22 0 0 1 40 6Z"/></svg><span class="placa-txt">exame<br>noturno</span></div>
-        <p class="u-nome">Polissonografia</p>
-        <h3>Laboratório do Sono</h3>
-        <p class="u-end"><a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Arturo+Toscanini+36+Santo+Antonio+Belo+Horizonte+MG" target="_blank" rel="noopener">Rua Arturo Toscanini, 36, Santo Antônio</a></p>
-        <p>Exame noturno, em apartamentos completos.</p>
-        <p class="u-como">Com agendamento pelo <a href="tel:+553132695560">(31) 3269-5560</a>.</p>
-      </article>
+  <div class="atalhos">
+    <div class="in atalhos-in">
+      <a href="tel:+553132280000"><span>Central de agendamento</span>(31) 3228-0000</a>
+      <a href="tel:+553132695560"><span>Laboratório do Sono</span>(31) 3269-5560</a>
+      <a href="https://www.entregadeexames.com.br/" target="_blank" rel="noopener"><span>Exames realizados</span>Resultados de exames</a>
     </div>
   </div>
 </section>
 
+<!-- O NÚCLEO -->
 <section class="nucleo" id="nucleo">
   <div class="in nuc-grade">
-    <div class="nuc-texto">
-      <div class="fundacao" aria-label="Abril de 1993: cinco médicos fundam o Núcleo de Otorrino">
-        <div class="cinco" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-        <p><strong>Abril de 1993</strong>cinco médicos fundam o Núcleo de Otorrino</p>
-      </div>
+    <div class="nuc-lateral">
       <h2>O Núcleo</h2>
-      <p>O Núcleo de Otorrino foi fundado em abril de 1993 por cinco médicos que queriam reunir em um só lugar a pesquisa, os procedimentos e os diagnósticos especializados em otorrinolaringologia e cirurgia de cabeça e pescoço.</p>
-      <p>Desde então, o atendimento ao paciente acontece ao lado do ensino, da pesquisa e da pós-graduação. O Núcleo recebe médicos residentes e mantém a Especialização em Otorrinolaringologia NOBH, programa credenciado pela Associação Brasileira de Otorrinolaringologia e Cirurgia Cérvico-Facial (ABORL-CCF). Hoje são três endereços em Belo Horizonte, com pronto atendimento aberto todos os dias do ano, dez consultórios na Unidade II e um laboratório próprio para os exames do sono.</p>
+      <p class="nuc-fund"><strong>Abril de 1993</strong>Fundação por cinco médicos</p>
     </div>
+    <div class="nuc-texto">
+      <p>O Núcleo de Otorrino foi fundado em abril de 1993 por cinco médicos que queriam reunir em um só lugar a pesquisa, os procedimentos e os diagnósticos especializados em otorrinolaringologia e cirurgia de cabeça e pescoço.</p>
+      <p>O ensino e a pesquisa acompanham o atendimento desde então. O Núcleo recebe médicos residentes e mantém a própria Especialização em Otorrinolaringologia.</p>
+      <p>Hoje são três endereços em Belo Horizonte: o Pronto Atendimento, aberto todos os dias do ano, a Unidade II, com dez consultórios e as salas de exame, e o Laboratório do Sono.</p>
+    </div>
+  </div>
+  <div class="in mvv">
     <div class="abas" data-abas>
       <div class="abas-lista" role="tablist" aria-label="Missão, visão e valores">
         <button role="tab" id="t-missao" aria-controls="p-missao" aria-selected="true">Missão</button>
@@ -162,13 +155,83 @@
   </div>
 </section>
 
-<section class="exames" id="exames">
+<!-- UNIDADES -->
+<section class="unidades" id="unidades">
   <div class="in">
-    <div class="exa-topo">
-      <h2>Especialidade e exames</h2>
-      <p>A otorrinolaringologia é uma especialidade clínica e cirúrgica que trata doenças da cabeça e do pescoço, com atenção ao ouvido, ao nariz e à garganta. Por isso, ela também cuida da audição, da respiração, da voz, do sono e das alergias respiratórias. Os exames abaixo são feitos na Unidade II, com agendamento. Ao marcar, confirme o preparo e a cobertura do seu convênio.</p>
+    <h2>Unidades e horários</h2>
+    <div class="u-lista">
+      <article class="u-linha">
+        <p class="u-num">I</p>
+        <div class="u-nome">
+          <h3>Pronto Atendimento</h3>
+          <p>Unidade I</p>
+        </div>
+        <div class="u-dado">
+          <p class="u-rot">Endereço</p>
+          <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+do+Contorno+6687+Belo+Horizonte+MG" target="_blank" rel="noopener">Av. do Contorno, 6.687</a></p>
+        </div>
+        <div class="u-dado">
+          <p class="u-rot">Horário</p>
+          <p>Todos os dias, inclusive feriados, das 7h às 21h</p>
+        </div>
+        <div class="u-dado">
+          <p class="u-rot">Atendimento</p>
+          <p>Por ordem de chegada, sem agendamento</p>
+        </div>
+      </article>
+      <article class="u-linha">
+        <p class="u-num">II</p>
+        <div class="u-nome">
+          <h3>Consultas e exames</h3>
+          <p>Unidade II</p>
+        </div>
+        <div class="u-dado">
+          <p class="u-rot">Endereço</p>
+          <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+do+Contorno+6500+Funcionarios+Belo+Horizonte+MG" target="_blank" rel="noopener">Av. do Contorno, 6.500, 5º andar, Funcionários</a></p>
+        </div>
+        <div class="u-dado">
+          <p class="u-rot">Horário</p>
+          <p>Consultas: segunda a sexta, das 7h às 18h</p>
+          <p>Exames: segunda a sexta, das 7h às 18h, e sábado, das 7h às 13h</p>
+        </div>
+        <div class="u-dado">
+          <p class="u-rot">Atendimento</p>
+          <p>Com agendamento pelo <a href="tel:+553132280000">(31) 3228-0000</a>, telefone e WhatsApp</p>
+        </div>
+      </article>
+      <article class="u-linha">
+        <p class="u-num u-num-sono" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M40 6a26 26 0 1 0 18 44A22 22 0 0 1 40 6Z"/></svg></p>
+        <div class="u-nome">
+          <h3>Laboratório do Sono</h3>
+          <p>Polissonografia</p>
+        </div>
+        <div class="u-dado">
+          <p class="u-rot">Endereço</p>
+          <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Arturo+Toscanini+36+Santo+Antonio+Belo+Horizonte+MG" target="_blank" rel="noopener">Rua Arturo Toscanini, 36, Santo Antônio</a></p>
+        </div>
+        <div class="u-dado">
+          <p class="u-rot">Horário</p>
+          <p>Exame noturno, em apartamentos completos</p>
+        </div>
+        <div class="u-dado">
+          <p class="u-rot">Atendimento</p>
+          <p>Com agendamento pelo <a href="tel:+553132695560">(31) 3269-5560</a></p>
+        </div>
+      </article>
     </div>
-    <div class="exa-grade">
+  </div>
+</section>
+
+<!-- EXAMES -->
+<section class="exames" id="exames">
+  <div class="in exa-grade">
+    <div class="exa-intro">
+      <h2>Especialidade e exames</h2>
+      <p>A otorrinolaringologia é uma especialidade clínica e cirúrgica que trata doenças do ouvido, do nariz, da garganta e de outras regiões da cabeça e do pescoço. Também cuida da audição, do equilíbrio, da voz, da respiração e do sono.</p>
+      <p>Os exames desta lista são feitos na Unidade II, com agendamento. Ao marcar, pergunte sobre o preparo e confirme a cobertura do seu convênio.</p>
+      <p class="nota">Para ver o resultado, acesse <a href="https://www.entregadeexames.com.br/" target="_blank" rel="noopener">Resultados de exames</a>.</p>
+    </div>
+    <div class="exa-listas">
       <div>
         <h3>Audição e equilíbrio</h3>
         <dl class="lista">
@@ -176,67 +239,89 @@
           <dt>SRT</dt><dd>Identifica a menor intensidade em que a pessoa reconhece palavras.</dd>
           <dt>Impedanciometria</dt><dd>Avalia o tímpano e a orelha média.</dd>
           <dt>Testes vestibulares</dt><dd>Investigam o labirinto e o equilíbrio.</dd>
-          <dt>BERA</dt><dd>Registra a resposta do nervo auditivo aos sons.</dd>
-          <dt>Otoemissões acústicas</dt><dd>Conhecido como teste da orelhinha.</dd>
+          <dt>BERA</dt><dd>Registra a resposta do nervo auditivo e do tronco encefálico aos sons.</dd>
+          <dt>Otoemissões acústicas</dt><dd>Avaliam a resposta da cóclea, a parte interna da orelha, aos sons. É o exame usado no teste da orelhinha.</dd>
         </dl>
       </div>
       <div>
         <h3>Nariz, garganta e voz</h3>
         <dl class="lista">
-          <dt>Videolaringoscopia</dt><dd>Examina a laringe e as pregas vocais por vídeo.</dd>
+          <dt>Videolaringoscopia</dt><dd>Examina a laringe e as pregas vocais com uma câmera.</dd>
           <dt>Videoestroboscopia</dt><dd>Mostra em detalhe a vibração das pregas vocais.</dd>
           <dt>Videoendoscopia nasossinusal</dt><dd>Avalia o interior do nariz e os seios da face.</dd>
           <dt>Videonasolaringoscopia com deglutição</dt><dd>Acompanha o caminho do alimento ao engolir.</dd>
         </dl>
-        <p class="nota">O resultado dos exames fica disponível no site <a href="https://www.entregadeexames.com.br/" target="_blank" rel="noopener">Entrega de Exames</a>.</p>
       </div>
     </div>
   </div>
 </section>
 
+<!-- SONO -->
 <section class="sono" id="sono">
   <div class="in sono-grade">
     <div class="sono-texto">
       <h2>Laboratório do Sono</h2>
       <p>A polissonografia registra o sono durante a noite. Sensores colocados no corpo acompanham a atividade cerebral, os movimentos dos olhos, a atividade muscular, os batimentos do coração, a respiração, a oxigenação do sangue, o ronco e a posição do corpo.</p>
-      <p>O exame não é invasivo e avalia o sono espontâneo, sem medicamentos para induzi-lo. O laboratório tem apartamentos completos para o paciente passar a noite.</p>
-      <p class="sono-contato">Rua Arturo Toscanini, 36, Santo Antônio<br>Agendamento e informações pelo <a href="tel:+553132695560">(31) 3269-5560</a></p>
+      <p>O exame não é invasivo e avalia o sono espontâneo, sem medicamentos para induzi-lo. O paciente passa a noite em um dos apartamentos do laboratório.</p>
+      <p class="sono-contato">Rua Arturo Toscanini, 36, Santo Antônio<br>Agendamento e informações: <a href="tel:+553132695560">(31) 3269-5560</a></p>
     </div>
     <figure class="tracado">
       <div class="canais" id="canais"></div>
-      <figcaption>Os sinais acompanhados durante a polissonografia (ilustração).</figcaption>
+      <figcaption>Sinais monitorados durante a polissonografia (ilustração).</figcaption>
     </figure>
   </div>
 </section>
 
+<!-- ESPECIALIZAÇÃO -->
 <section class="espec" id="especializacao">
   <div class="in espec-grade">
-    <div>
+    <div class="espec-texto">
       <h2>Especialização em Otorrinolaringologia NOBH</h2>
-      <p>A formação de especialistas faz parte do Núcleo desde a fundação. O programa é credenciado pela Associação Brasileira de Otorrinolaringologia e Cirurgia Cérvico-Facial (ABORL-CCF) e seleciona os médicos especializandos por edital.</p>
-      <p>Os especializandos recebem bolsa de estudo como ajuda de custo e alimentação, conforme o regulamento do NOBH.</p>
-      <p class="coord">Coordenação da Especialização: Dr. Roberto Eustáquio Santos Guimarães<br>Coordenação do Núcleo: Dr. Antônio Lobo de Rezende Neto<br>Contato: <a href="mailto:residenciamedica.nobh@gmail.com">residenciamedica.nobh@gmail.com</a></p>
+      <p>O Núcleo forma especialistas desde a fundação. O programa é credenciado pela Associação Brasileira de Otorrinolaringologia e Cirurgia Cérvico-Facial (ABORL-CCF), e a seleção é feita por edital.</p>
+      <p>Os especializandos recebem bolsa de estudo, como ajuda de custo, e alimentação por ticket refeição, conforme o regulamento do NOBH.</p>
+      <dl class="ficha">
+        <dt>Turma</dt><dd>2027 a 2029</dd>
+        <dt>Vagas</dt><dd>3</dd>
+        <dt>Início</dt><dd>1º de fevereiro de 2027</dd>
+        <dt>Seleção</dt><dd>Prova teórica (40 pontos), entrevista (30 pontos) e análise de currículo (30 pontos)</dd>
+        <dt>Coordenação</dt><dd>Dr. Roberto Eustáquio Santos Guimarães, coordenador da Especialização<br>Dr. Antônio Lobo de Rezende Neto, coordenador do Núcleo</dd>
+        <dt>Contato</dt><dd><a href="mailto:residenciamedica.nobh@gmail.com">residenciamedica.nobh@gmail.com</a></dd>
+      </dl>
       <a class="bt bt-azul" href="edital-especializacao-2027.html">Ler o edital</a>
     </div>
-    <dl class="ficha">
-      <dt>Turma</dt><dd>2027 a 2029</dd>
-      <dt>Vagas</dt><dd>3</dd>
-      <dt>Início</dt><dd>1º de fevereiro de 2027</dd>
-      <dt>Seleção</dt><dd>Prova teórica (40 pontos), entrevista (30 pontos) e análise de currículo (30 pontos)</dd>
-    </dl>
+    <div class="calendario">
+      <h3>Calendário do processo seletivo</h3>
+      <p class="cal-aviso">Inscrições encerradas em 30/11/2026.</p>
+      <ol>
+        <li><time>02/12</time><span>Divulgação dos inscritos</span></li>
+        <li><time>09/12</time><span>Prova teórica, às 19h, no Dayrell Hotel &amp; Centro de Convenções</span></li>
+        <li><time>10/12</time><span>Prazo para recurso da prova</span></li>
+        <li><time>11/12</time><span>Resultado dos recursos e da primeira etapa</span></li>
+        <li><time>16/12</time><span>Entrevistas e análise de currículo</span></li>
+        <li><time>18/12</time><span>Resultado final, até as 12h</span></li>
+        <li><time>22/12</time><span>Apresentação à Coordenação, às 13h</span></li>
+        <li><time>01/02/2027</time><span>Início da Especialização</span></li>
+      </ol>
+    </div>
   </div>
 </section>
 
+<!-- CONTATO -->
 <section class="contato" id="contato">
-  <div class="in cont-in">
+  <div class="in cont-grade">
     <div>
       <h2>Fale com o Núcleo</h2>
-      <p>Consultas e exames são marcados pela central, por telefone ou WhatsApp. O mesmo número recebe dúvidas, sugestões e reclamações.</p>
+      <p>Consultas e exames são marcados pela central de agendamento, por telefone ou WhatsApp.</p>
     </div>
-    <div class="cont-acao">
+    <div class="cont-num">
+      <p class="u-rot">Central de agendamento</p>
       <a class="fone" href="tel:+553132280000">(31) 3228-0000</a>
       <a class="bt bt-ouro" href="https://wa.me/553132280000" target="_blank" rel="noopener">Chamar no WhatsApp</a>
-      <p>Laboratório do Sono: <a href="tel:+553132695560">(31) 3269-5560</a></p>
+    </div>
+    <div class="cont-num">
+      <p class="u-rot">Laboratório do Sono</p>
+      <a class="fone" href="tel:+553132695560">(31) 3269-5560</a>
+      <p>Agendamento e informações sobre a polissonografia</p>
     </div>
   </div>
 </section>
@@ -248,7 +333,7 @@
     <img src="assets/logo/logo-horizontal-negativa.svg" alt="Núcleo de Otorrino" width="200" height="59" class="rod-logo">
     <nav class="rod-nav" aria-label="Rodapé">
       <a href="#nucleo">O Núcleo</a>
-      <a href="#horarios">Unidades e horários</a>
+      <a href="#unidades">Unidades e horários</a>
       <a href="#exames">Exames</a>
       <a href="#sono">Laboratório do Sono</a>
       <a href="#especializacao">Especialização</a>

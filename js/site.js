@@ -12,10 +12,16 @@
     const anoAtual = document.getElementById('ano-atual');
   if (anoAtual) anoAtual.textContent = t.ano;
 
-  /* ---------- aberto agora (Pronto Atendimento) ---------- */
-  const h = t.hora + t.min / 60;
-  document.querySelectorAll('[data-status="pa"]').forEach(el => {
-    el.textContent = (h >= 7 && h < 21) ? 'Aberto agora' : (h < 7 ? 'Abre hoje às 7h' : 'Abre amanhã às 7h');
+  /* ---------- aberto agora ---------- */
+  const h = t.hora + t.min / 60, util = t.dia >= 1 && t.dia <= 5, sab = t.dia === 6;
+  const st = {
+    pa: () => (h >= 7 && h < 21) ? 'Aberto agora' : (h < 7 ? 'Abre hoje às 7h' : 'Abre amanhã às 7h'),
+    consultas: () => (util && h >= 7 && h < 18) ? 'Aberto agora' : '',
+    exames: () => ((util && h >= 7 && h < 18) || (sab && h >= 7 && h < 13)) ? 'Aberto agora' : ''
+  };
+  document.querySelectorAll('[data-status]').forEach(el => {
+    const fn = st[el.dataset.status];
+    if (fn) el.textContent = fn();
   });
 
   /* ---------- abas ---------- */
